@@ -1,0 +1,24 @@
+# Core RAG / embeddings
+sentence-transformers
+transformers
+torch
+numpy
+
+# Vector database
+chromadb
+
+# Local LLM
+ollama
+
+# Medicine / biomedical NLP
+med7
+spacy
+
+# HTTP / data acquisition
+requests
+
+# XML processing
+lxml
+
+# Utilities
+tqdm
